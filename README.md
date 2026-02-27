@@ -4,17 +4,18 @@
 _Agriculture is the backbone of the Indian economy. For agriculture, the most important thing is water source, i.e. rainfall. The prediction of the amount of rainfall gives alertness to farmers by knowing early they can protect their crops from rain. So, it is important to predict the rainfall accurately as much as possible. Exploration and analysis of data on rainfall over various regions of India and especially the regions where agricultural works have been done persistently in a wide range. With the help of analysis and the resultant data, future rainfall prediction for those regions using various machine learning techniques such as XGBoost classifier, SVM classifiers, Decision tree, Naive bayes classifier, Logistic regression._
 
 
-## Team ID : LTVIP2026TMIDS66153
-Team Leader : Gajjala Gnanendra Reddy 
+## Team ID : LTVIP2026TMIDS88369
+
+Team Leader : Nakka V S Subrahmanya Santosh
 
 Team member : Purini Deepa
 
-Team member : Patan Md Muzzammil Khan
+Team member : Kukkala Abhiram Reddy
 
-Team member : Neelam Suneel
+Team member : Tejaswi Jampani
 
 
-College: [Annamacharya institute of technology&sciences, Kadapa]
+College: [Vishnu Institute of Technology, Bhimavaram]
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c602e4a4-5f01-406c-a3ac-3ded27312ec3" />
 
